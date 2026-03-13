@@ -2,7 +2,7 @@
 
 An interactive revenue analytics dashboard designed for revenue accounting teams managing **multi-entity, multi-currency SaaS businesses**. Automates flux analysis, generates variance commentary, and produces audit-ready reports aligned with **ASC 606** disclosure requirements.
 
-**🔗 [Live Demo](https://revlens-flux-analysis.streamlit.app)**
+**🔗 [Live Demo](https://revlens-flux-analy-bxchzurmmjcstuancfhv69.streamlit.app)**
 
 ![Built with Streamlit](https://img.shields.io/badge/Built%20with-Streamlit-ff4b4b?logo=streamlit)
 ![Python](https://img.shields.io/badge/Python-3.10+-3776ab?logo=python)
