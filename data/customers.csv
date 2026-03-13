@@ -1,0 +1,36 @@
+id,name,entity,product,tier
+C-100,TechFlow Inc,US-Entity,Platform Pro,enterprise
+C-101,DataSphere Ltd,UK-Entity,Platform Standard,mid-market
+C-102,CloudNine Corp,US-Entity,Platform Pro,enterprise
+C-103,InnovateTech,IN-Entity,Platform Basic,smb
+C-104,Quantum Analytics,US-Entity,Platform Standard,mid-market
+C-105,NexGen Solutions,BR-Entity,Platform Standard,mid-market
+C-106,AlphaWave Digital,UK-Entity,Platform Pro,enterprise
+C-107,Prisma Systems,US-Entity,Platform Basic,smb
+C-108,Vertex AI Labs,IN-Entity,Platform Standard,mid-market
+C-109,FusionPoint,BR-Entity,Platform Basic,smb
+C-110,ClearPath Software,US-Entity,Platform Pro,enterprise
+C-111,BlueSky Dynamics,UK-Entity,Platform Standard,mid-market
+C-112,Pinnacle Data,US-Entity,Platform Standard,mid-market
+C-113,Catalyst Corp,IN-Entity,Platform Pro,enterprise
+C-114,Meridian Tech,BR-Entity,Platform Standard,mid-market
+C-115,Horizon Labs,US-Entity,Platform Pro,enterprise
+C-116,Evergreen Systems,UK-Entity,Platform Basic,smb
+C-117,Summit Solutions,US-Entity,Platform Standard,mid-market
+C-118,Apex Digital,IN-Entity,Platform Basic,smb
+C-119,Vanguard Tech,BR-Entity,Platform Pro,enterprise
+C-120,Orion Analytics,US-Entity,Platform Pro,enterprise
+C-121,Stellar Systems,UK-Entity,Platform Standard,mid-market
+C-122,Nova Dynamics,US-Entity,Platform Standard,mid-market
+C-123,Zenith Corp,IN-Entity,Platform Standard,mid-market
+C-124,Atlas Software,BR-Entity,Platform Basic,smb
+C-125,Forge Technologies,US-Entity,Platform Pro,enterprise
+C-126,Wavelength Inc,UK-Entity,Platform Pro,enterprise
+C-127,CoreLogic Systems,US-Entity,Platform Basic,smb
+C-128,Trident Data,IN-Entity,Platform Pro,enterprise
+C-129,Compass Analytics,BR-Entity,Platform Standard,mid-market
+C-130,Nexus Cloud,US-Entity,Platform Pro,enterprise
+C-131,Beacon Tech,UK-Entity,Platform Standard,mid-market
+C-132,Keystone Labs,US-Entity,Platform Standard,mid-market
+C-133,Radiant Systems,IN-Entity,Platform Basic,smb
+C-134,Pioneer Digital,BR-Entity,Platform Standard,mid-market

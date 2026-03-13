@@ -1,0 +1,10 @@
+account_code,account_name,type,category
+4100,Subscription Revenue,Revenue,Subscription
+4200,Usage Revenue,Revenue,Usage
+4300,Services Revenue,Revenue,Services
+4400,Licensing Revenue,Revenue,Licensing
+2400,Deferred Revenue - Current,Liability,Deferred Revenue
+2410,Deferred Revenue - Non-Current,Liability,Deferred Revenue
+1300,Contract Assets,Asset,Contract Asset
+1200,Accounts Receivable,Asset,Receivable
+1310,Unbilled Revenue,Asset,Contract Asset
